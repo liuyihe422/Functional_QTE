@@ -52,13 +52,13 @@ Open any CSV in a spreadsheet or read it in R with `read.csv()`, for example `re
 
 | File | Contents | Manuscript |
 | --- | --- | --- |
-| [results/ise_tables.csv](results/ise_tables.csv) | Functional slope estimates summarized by MISE, AISE and ISB. | Table 1 and Tables S6–S9 |
-| [vector_slope.csv](vector_slope.csv) | Vector slope results summarized by MedSE, MSE and SB. | Table 1 and Tables S6–S9 |
-| [results/pairs_table.csv](results/pairs_table.csv) | Bias, variance and RMSE of the functional FQTE estimators. | Table 2 and Tables S10–S13 |
-| [vector_pairs.csv](vector_pairs.csv) | Bias, variance and RMSE of the vector FQTE estimators. | Table 2 and Tables S10–S13 |
+| [results/ise_tables.csv](results/ise_tables.csv) | Functional slope estimates summarized by MISE, AISE and ISB. | Table 1 and Tables S2–S5 |
+| [vector_slope.csv](vector_slope.csv) | Vector slope results summarized by MedSE, MSE and SB. | Table 1 and Tables S2–S5 |
+| [results/pairs_table.csv](results/pairs_table.csv) | Bias, variance and RMSE of the functional FQTE estimators. | Table 2 and Tables S6–S9 |
+| [vector_pairs.csv](vector_pairs.csv) | Bias, variance and RMSE of the vector FQTE estimators. | Table 2 and Tables S6–S9 |
 | [results/slope_coverage.csv](results/slope_coverage.csv) | Coverage and mean interval length at each grid point. Table 3 averages both measures over the grid. | Table 3 |
-| [results/pairs_coverage.csv](results/pairs_coverage.csv) | Coverage and mean interval length for each trajectory pair. | Table 3 and Table S5 |
-| [results/balance_long.csv](results/balance_long.csv) | F-statistics for the association between each retained score and the covariates. | Figures S2–S3 |
+| [results/pairs_coverage.csv](results/pairs_coverage.csv) | Coverage and mean interval length for each trajectory pair. | Table 3 and Table S1 |
+| [results/balance_long.csv](results/balance_long.csv) | F-statistics for the association between each retained score and the covariates. | Figures S1–S2 |
 | [results/weights_summary.csv](results/weights_summary.csv) | Effective sample sizes, maximum weights, weighted correlations and convergence diagnostics. | Section 4.1 |
 
 ### Figures and intermediate files
@@ -67,9 +67,9 @@ The following paths are relative to [results/](results/).
 
 | Path | Contents |
 | --- | --- |
-| [F_Statistics_Figure/](results/F_Statistics_Figure/) | Boxplots of F-statistics before and after weighting (Figures S2–S3). |
-| [Slope_Boostrap_Figure/](results/Slope_Boostrap_Figure/) | Pointwise slope intervals plotted against the reference slope (Figure S4). |
+| [F_Statistics_Figure/](results/F_Statistics_Figure/) | Boxplots of F-statistics before and after weighting (Figures S1–S2). |
+| [Slope_Boostrap_Figure/](results/Slope_Boostrap_Figure/) | Pointwise slope intervals plotted against the reference slope (Figure S3). |
 | [Pairs_Figure/](results/Pairs_Figure/) | Plots of the four treatment trajectory pairs. |
-| [bands_N400.rds](results/bands_N400.rds), [bands_N800.rds](results/bands_N800.rds) | Saved slope estimates for redrawing Figure S4. |
+| [bands_N400.rds](results/bands_N400.rds), [bands_N800.rds](results/bands_N800.rds) | Saved slope estimates for redrawing Figure S3. |
 | [coverage/](results/coverage/) | Per-replication FQTE estimates and intervals used by `pairs_tables.R`. |
 | `setting_*_N*/` | Each folder contains raw simulation objects (`*_raw.rds`), fitted slopes (`*_beta.rds`) and error summaries (`*_ise.rds`) for one group of settings and sample size. |
