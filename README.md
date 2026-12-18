@@ -73,3 +73,7 @@ The following paths are relative to [results/](results/).
 | [bands_N400.rds](results/bands_N400.rds), [bands_N800.rds](results/bands_N800.rds) | Saved slope estimates for redrawing Figure S3. |
 | [coverage/](results/coverage/) | Per-replication FQTE estimates and intervals used by `pairs_tables.R`. |
 | `setting_*_N*/` | Each folder contains raw simulation objects (`*_raw.rds`), fitted slopes (`*_beta.rds`) and error summaries (`*_ise.rds`) for one group of settings and sample size. |
+
+## License
+
+The code is released under the MIT License; see [LICENSE](LICENSE).
